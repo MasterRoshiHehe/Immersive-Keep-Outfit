@@ -40,6 +40,25 @@ To remove it, delete `scripts\keep_outfit.luau`. Your saves keep working.
 - If you open such a menu right after loading, the mod steps aside: you are choosing for yourself.
 - It writes what it does to `vise.log`, on lines with `keep_outfit:`.
 
+## Works together with
+
+- **[Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port)**: If you undress her in the menu, Immersive Keep Outfit leaves her that way. Optional.
+
+## My other Leonida mods
+
+- [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies): CBBE bodies with physics, soft breasts, muscles that grow and body presets
+- [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing): keeps clothes out of her body and out of each other
+- [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port): a character editor and outfit menu
+- [More Outfit Slots](https://github.com/MasterRoshiHehe/More-Outfit-Slots): more places to save outfits, on the phone
+- [Immersive Hair Growth](https://github.com/MasterRoshiHehe/Immersive-Hair-Growth): hair that grows with time
+- [Immersive Gym Training](https://github.com/MasterRoshiHehe/Immersive-Gym-Training): each exercise trains its own muscles
+- [Immersive Needs](https://github.com/MasterRoshiHehe/Immersive-Needs): hunger and thirst
+- [Immersive Showers](https://github.com/MasterRoshiHehe/Immersive-Showers): a free camera in the shower, and a towel afterwards
+- [Immersive Shop Hours](https://github.com/MasterRoshiHehe/Immersive-Shop-Hours): shops close at night
+- [Immersive Mod Wheel](https://github.com/MasterRoshiHehe/Immersive-Mod-Wheel): a MODS tab in the game's own wheel
+- [Immersive Skate](https://github.com/MasterRoshiHehe/Immersive-Skate): Skate 3 skateboarding, with the board as a weapon too
+- [Immersive OStim](https://github.com/MasterRoshiHehe/Immersive-OStimLeonida): OStimGTA with the game's own look and controls (adults only)
+
 ## Credits
 
 - **letilav0**: [VISE](https://github.com/letilav0/VISE), which can store a mod's own data in the story save.
