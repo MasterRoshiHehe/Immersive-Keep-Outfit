@@ -40,6 +40,15 @@ To remove it, delete `scripts\keep_outfit.luau`. Your saves keep working.
 - If you open such a menu right after loading, the mod steps aside: you are choosing for yourself.
 - It writes what it does to `vise.log`, on lines with `keep_outfit:`.
 
+## Settings for mods by others
+
+The version is the one it is played with. Others may work too. Close the game before you change an `.ini`.
+
+| Mod | What happens | Settings |
+|---|---|---|
+| Load Where Saved (1.3.0) | It dresses her first. This mod looks 8 seconds or more after loading and only steps in if she wears something else. | Nothing to change. `restore_outfit=1` is fine |
+| [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) (2.3.3, version Immersive) | Its clothes are remembered like any other. | In `WardrobeStudio.ini`: `keep_saved=1` |
+
 ## Works together with
 
 - **[Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port)**: If you undress her in the menu, Immersive Keep Outfit leaves her that way. Optional.
